@@ -1,0 +1,4 @@
+First line. Short word: a.
+Second line without dots, but big words here.
+Third line. Another dot here.
+Last dot. End.
